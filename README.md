@@ -2,9 +2,9 @@
 
 I build multi-agent assistants on Grok Bot and small, playable browser games. Based in İzmir, Türkiye.
 
-**Applying to Grok for Builders.** This page is the single entry point to my latest work.
-
 ## Building with Grok
+
+**➡ Repository: [grok-bot-agent-system](https://github.com/oguzhanturkmen09/grok-bot-agent-system)** — architecture, role templates, operating rules, routines and skills of the system below, sanitized and ready to read.
 
 I run a **14-agent personal assistant system on Grok Bot**. Each agent has one domain and a written set of rules. They share a git-versioned knowledge base and a decision log, and they coordinate in a shared Slack channel: each participating agent has its own listener and wakes only when it is named, so one conversation does not fill every agent's context.
 
@@ -35,6 +35,8 @@ flowchart LR
   Bridges --- Shared
 ```
 
+Details: [architecture and lessons learned](https://github.com/oguzhanturkmen09/grok-bot-agent-system#readme) · [agent role templates](https://github.com/oguzhanturkmen09/grok-bot-agent-system/tree/main/agents) · [operating rules](https://github.com/oguzhanturkmen09/grok-bot-agent-system/blob/main/rules/operating-rules.md) · [routines](https://github.com/oguzhanturkmen09/grok-bot-agent-system/tree/main/routines).
+
 This is how I work day to day. The games below were built with AI-assisted development under the same discipline: written acceptance criteria, automated checks, and a clear owner for each change.
 
 ## Games and apps
@@ -48,7 +50,7 @@ Everything below runs in a plain browser, phone first, with no backend.
 | **Zeybek Survivors** *(alpha)* | A Zeybek-themed survivor-style action game: drag to move, attacks fire automatically. Character selection in the 1.3 alpha. | [▶ Play](https://oguzhanturkmen09.github.io/zeybek-survivors/) | [zeybek-survivors](https://github.com/oguzhanturkmen09/zeybek-survivors) |
 | **Efe'nin Kahvesi** | A one-hand mobile arcade game about running a village coffeehouse: Turkish coffee timing, toast, an apprentice and more tables. v15. | [▶ Play](https://oguzhanturkmen09.github.io/efenin-kahvesi/) | [efenin-kahvesi](https://github.com/oguzhanturkmen09/efenin-kahvesi) |
 
-Game interfaces are in Turkish. Real-phone testing is still pending for most titles; each repo lists what is still alpha or unfinished.
+Game interfaces are in Turkish. Each repo lists what is still alpha or unfinished.
 
 ## Tech
 
@@ -58,7 +60,7 @@ JavaScript (vanilla, ES modules), three.js, Canvas 2D, WebAudio, esbuild, Playwr
 
 ## 🇹🇷 Türkçe
 
-Grok Bot üzerinde 14 ajanlık kişisel asistan sistemi kuruyorum. Her ajanın tek bir alanı ve yazılı kuralları var; ortak bir git bilgi tabanı ve karar kaydı paylaşırlar; Slack'te yalnızca adı geçince uyanırlar. Koordinatör, denetçi, kapasite yöneticisi, alan ajanları ve diğer AI araçları için köprü ajanları var. Dışarı giden mesaj, git push ve satın alma için insan onayı gerekir.
+Grok Bot üzerinde 14 ajanlık kişisel asistan sistemi kuruyorum ([grok-bot-agent-system](https://github.com/oguzhanturkmen09/grok-bot-agent-system): mimari, rol şablonları, kurallar, rutinler ve skill'ler). Her ajanın tek bir alanı ve yazılı kuralları var; ortak bir git bilgi tabanı ve karar kaydı paylaşırlar; Slack'te yalnızca adı geçince uyanırlar. Koordinatör, denetçi, kapasite yöneticisi, alan ajanları ve diğer AI araçları için köprü ajanları var. Dışarı giden mesaj, git push ve satın alma için insan onayı gerekir.
 
 Aşağıdaki oyunlar aynı disiplinle, yapay zekâ destekli geliştirildi. Hepsi sade bir tarayıcıda, önce telefon düşünülerek, sunucu olmadan çalışır.
 
@@ -69,4 +71,3 @@ Aşağıdaki oyunlar aynı disiplinle, yapay zekâ destekli geliştirildi. Hepsi
 
 Oyun arayüzleri Türkçedir.
 
-**Grok for Builders başvurusu.** Bu sayfa son çalışmalarıma giden tek giriş noktasıdır.
