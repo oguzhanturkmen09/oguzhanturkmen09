@@ -1,10 +1,45 @@
 # Oğuzhan Türkmen
 
-Small, playable web games and apps. Everything below runs in a plain browser, phone first, with no backend. Built with AI assistance, checked with automated tests.
+I build multi-agent assistants on Grok Bot and small, playable browser games. Based in İzmir, Türkiye.
 
 **Applying to Grok for Builders.** This page is the single entry point to my latest work.
 
-## Projects
+## Building with Grok
+
+I run a **14-agent personal assistant system on Grok Bot**. Each agent has one domain and a written set of rules. They share a git-versioned knowledge base and a decision log, and they coordinate in a shared Slack channel: each participating agent has its own listener and wakes only when it is named, so one conversation does not fill every agent's context.
+
+The team:
+
+- a **head-of-bots** coordinator — creates and updates agents, writes operating rules, and delivers a daily digest of open decisions
+- an **auditor** — checks rule compliance and publishes a weekly quality report
+- an **AI capacity manager** — decides which work goes to which tool, tracks usage limits, and gives a go / no-go on heavy jobs
+- **domain agents** for career work, personal investment research, game product ownership, project-management office work, client delivery, and R&D-incentive / finance research
+- a **joker / research** agent for new or one-off topics
+- **tool-bridge agents** for other AI tools (only the matching bridge may call that tool)
+
+Operating rules, in short:
+
+- one owner per topic
+- token-efficient messaging — no status-only pings; high-priority messages only when action is due
+- human approval before anything leaves the system: outbound messages, git pushes, and purchases
+- the auditor flags missed fixes and rule breaks; structural issues go to the coordinator
+
+```mermaid
+flowchart LR
+  Me --> Head[Head of Bots]
+  Head --> Audit[Auditor]
+  Head --> Cap[AI capacity manager]
+  Head --> Domain[Domain agents]
+  Cap --> Bridges[Tool-bridge agents]
+  Domain --- Shared[Shared Slack + git KB]
+  Bridges --- Shared
+```
+
+This is how I work day to day. The games below were built with AI-assisted development under the same discipline: written acceptance criteria, automated checks, and a clear owner for each change.
+
+## Games and apps
+
+Everything below runs in a plain browser, phone first, with no backend.
 
 | Project | What it is | Play | Code |
 |---|---|---|---|
@@ -13,25 +48,19 @@ Small, playable web games and apps. Everything below runs in a plain browser, ph
 | **Zeybek Survivors** *(alpha)* | A Zeybek-themed survivor-style action game: drag to move, attacks fire automatically. Character selection in the 1.3 alpha. | [▶ Play](https://oguzhanturkmen09.github.io/zeybek-survivors/) | [zeybek-survivors](https://github.com/oguzhanturkmen09/zeybek-survivors) |
 | **Efe'nin Kahvesi** | A one-hand mobile arcade game about running a village coffeehouse: Turkish coffee timing, toast, an apprentice and more tables. v15. | [▶ Play](https://oguzhanturkmen09.github.io/efenin-kahvesi/) | [efenin-kahvesi](https://github.com/oguzhanturkmen09/efenin-kahvesi) |
 
-Game interfaces are in Turkish.
-
-## How I work
-
-- **Single-file, no-backend builds** that are easy to host and easy to audit.
-- **Test before shipping:** game logic runs headless in Node; UI flows are checked in a browser at phone (390×844) and desktop sizes.
-- **Honest status:** real-phone testing is still pending for most projects, and each repo says what is still alpha or unfinished.
+Game interfaces are in Turkish. Real-phone testing is still pending for most titles; each repo lists what is still alpha or unfinished.
 
 ## Tech
 
-JavaScript (vanilla, ES modules), three.js, Canvas 2D, WebAudio, esbuild, Playwright.
+JavaScript (vanilla, ES modules), three.js, Canvas 2D, WebAudio, esbuild, Playwright. The assistant system runs on Grok Bot, with a shared git knowledge base and Slack for coordination.
 
 ---
 
 ## 🇹🇷 Türkçe
 
-Küçük, oynanabilir web oyunları ve uygulamalar. Hepsi sade bir tarayıcıda, önce telefon düşünülerek, sunucu olmadan çalışır. Yapay zekâ desteğiyle geliştirilir, otomatik testlerle kontrol edilir.
+Grok Bot üzerinde 14 ajanlık kişisel asistan sistemi kuruyorum. Her ajanın tek bir alanı ve yazılı kuralları var; ortak bir git bilgi tabanı ve karar kaydı paylaşırlar; Slack'te yalnızca adı geçince uyanırlar. Koordinatör, denetçi, kapasite yöneticisi, alan ajanları ve diğer AI araçları için köprü ajanları var. Dışarı giden mesaj, git push ve satın alma için insan onayı gerekir.
 
-**Grok for Builders başvurusu.** Bu sayfa son çalışmalarıma giden tek giriş noktasıdır.
+Aşağıdaki oyunlar aynı disiplinle, yapay zekâ destekli geliştirildi. Hepsi sade bir tarayıcıda, önce telefon düşünülerek, sunucu olmadan çalışır.
 
 - **AppLab:** Yapay zekânın hatasını yakalamayı öğreten mobil web oyunu. [Oyna](https://oguzhanturkmen09.github.io/applab/)
 - **Ete Cafe:** Sahil çay bahçesinde geçen 3D kafe oyunu (tek HTML dosyası). [Oyna](https://oguzhanturkmen09.github.io/ete-cafe-showcase/)
@@ -39,3 +68,5 @@ Küçük, oynanabilir web oyunları ve uygulamalar. Hepsi sade bir tarayıcıda,
 - **Efe'nin Kahvesi:** Köy kahvesi işletme oyunu, tek elle oynanır. [Oyna](https://oguzhanturkmen09.github.io/efenin-kahvesi/)
 
 Oyun arayüzleri Türkçedir.
+
+**Grok for Builders başvurusu.** Bu sayfa son çalışmalarıma giden tek giriş noktasıdır.
